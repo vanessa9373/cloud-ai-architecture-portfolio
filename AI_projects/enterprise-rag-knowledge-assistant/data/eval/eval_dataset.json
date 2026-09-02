@@ -1,0 +1,30 @@
+[
+  {
+    "question": "How many days of PTO do full-time employees accrue per month?",
+    "expected_chunk_ids": ["data/sample_docs/pto_policy.md::chunk-0"]
+  },
+  {
+    "question": "How much PTO can be carried over into the next calendar year?",
+    "expected_chunk_ids": ["data/sample_docs/pto_policy.md::chunk-0"]
+  },
+  {
+    "question": "How quickly must the incident commander be paged after a SEV1 is declared?",
+    "expected_chunk_ids": ["data/sample_docs/incident_response_runbook.md::chunk-0"]
+  },
+  {
+    "question": "When is a postmortem required after an incident?",
+    "expected_chunk_ids": ["data/sample_docs/incident_response_runbook.md::chunk-0"]
+  },
+  {
+    "question": "What encryption is required for systems handling confidential or restricted data?",
+    "expected_chunk_ids": ["data/sample_docs/data_classification_policy.md::chunk-0"]
+  },
+  {
+    "question": "What is the base salary range for the VP compensation band?",
+    "expected_chunk_ids": ["data/sample_docs/executive_compensation_bands.md::chunk-0"]
+  },
+  {
+    "question": "What is the company's quarterly revenue forecast for next year?",
+    "expected_chunk_ids": []
+  }
+]

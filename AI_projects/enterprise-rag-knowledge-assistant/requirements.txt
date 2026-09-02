@@ -1,0 +1,10 @@
+# Core pipeline (ingestion, chunking, embeddings, retrieval, RBAC, audit,
+# evaluation) uses only the Python standard library — `scripts/run_demo.py`
+# and `scripts/run_eval.py` run with nothing installed.
+#
+# Install these only to run the API server or enable real LLM generation.
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.6
+anthropic>=0.34
+pytest>=8.0

@@ -1,0 +1,2 @@
+# Standard library only. pytest is optional, for running tests.
+pytest>=8.0

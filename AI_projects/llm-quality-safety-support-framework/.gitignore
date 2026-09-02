@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+data/last_eval_report.json

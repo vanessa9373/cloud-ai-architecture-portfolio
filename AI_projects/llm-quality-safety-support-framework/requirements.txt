@@ -1,0 +1,4 @@
+# Standard library only. Install anthropic to run against a real model
+# (RAG_LLM_PROVIDER-style provider switch is `get_model_client("anthropic")`).
+anthropic>=0.34
+pytest>=8.0

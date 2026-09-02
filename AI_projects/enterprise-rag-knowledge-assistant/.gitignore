@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+data/index/
+data/audit/
+data/eval/last_report.json
+.pytest_cache/

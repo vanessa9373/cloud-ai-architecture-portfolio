@@ -1,0 +1,10 @@
+option,line_item,annual_cost_usd
+Managed API,inference_input_tokens,1440.00
+Managed API,inference_output_tokens,7200.00
+Managed API,TOTAL,8640.00
+Self-Hosted,gpu_compute,17625.12
+Self-Hosted,engineering_mlops,49000.00
+Self-Hosted,storage,1200.00
+Self-Hosted,monitoring,2400.00
+Self-Hosted,contingency,3511.26
+Self-Hosted,TOTAL,73736.38
