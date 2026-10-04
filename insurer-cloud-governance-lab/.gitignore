@@ -1,0 +1,36 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+
+# Terraform: state and plans can contain secrets and account details
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*.auto.tfvars
+terraform.tfvars
+!*.tfvars.example
+
+# Credentials and local config
+.env
+.env.*
+*.pem
+*.key
+.aws/
+
+# Generated output (regenerate with make; evidence/ is committed deliberately)
+out/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

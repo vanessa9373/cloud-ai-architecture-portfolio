@@ -1,0 +1,3407 @@
+{
+  "metadata": {
+    "company": "Acme Mutual (fictional)",
+    "data": "SYNTHETIC - generated, not real workloads",
+    "generator_seed": 20261001,
+    "assessment_date": "2026-10-01",
+    "cost_basis": "synthetic_allocation: invented planning rates, not invoices"
+  },
+  "workloads": [
+    {
+      "workload_id": "WL-001",
+      "name": "Claims Intake Portal",
+      "owner": {
+        "team": "Claims Digital",
+        "accountable_role": "Claims Platform Lead"
+      },
+      "business_criticality": "mission_critical",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "vmware_vm"
+      },
+      "os": {
+        "family": "linux",
+        "version": "RHEL 8",
+        "support_status": "supported"
+      },
+      "cpu": {
+        "avg_util_pct": 23.6,
+        "peak_util_pct": 69.0,
+        "vcpus": 10
+      },
+      "memory": {
+        "avg_util_pct": 45.9,
+        "peak_util_pct": 80.0,
+        "gb": 56.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 250.0,
+        "type": "block_san",
+        "annual_growth_pct": 12.2
+      },
+      "database": {
+        "engine": "postgresql",
+        "version": "13",
+        "size_gb": 245.0
+      },
+      "traffic": {
+        "avg_tps": 24.8,
+        "peak_tps": 133.68,
+        "egress_gb_month": 756.0,
+        "inbound_connections_90d": 61689,
+        "peak_period": "storm season"
+      },
+      "dependencies": {
+        "workloads": [
+          "WL-003",
+          "WL-008",
+          "WL-037",
+          "WL-027"
+        ],
+        "external": [
+          "EXT-payment-gateway (partner)"
+        ]
+      },
+      "licensing": {
+        "model": "open_source"
+      },
+      "compatibility": {
+        "constraints": [],
+        "source_code_available": true,
+        "saas_alternative_available": false
+      },
+      "data": {
+        "classification": "restricted",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.95,
+        "rto_hours": 1,
+        "rpo_minutes": 5
+      },
+      "migration": {
+        "deadline": "2027-06-28",
+        "deadline_driver": "Primary data center lease exit",
+        "change_appetite": "medium"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 7860.0,
+        "storage_usd": 261.0,
+        "licensing_usd": 0,
+        "operations_labor_usd": 134634.0,
+        "facilities_usd": 1273.0
+      }
+    },
+    {
+      "workload_id": "WL-002",
+      "name": "Claims Intake Portal 2",
+      "owner": {
+        "team": "Claims Digital",
+        "accountable_role": "Claims Platform Lead"
+      },
+      "business_criticality": "mission_critical",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "vmware_vm"
+      },
+      "os": {
+        "family": "linux",
+        "version": "RHEL 8",
+        "support_status": "supported"
+      },
+      "cpu": {
+        "avg_util_pct": 31.4,
+        "peak_util_pct": 67.8,
+        "vcpus": 14
+      },
+      "memory": {
+        "avg_util_pct": 55.8,
+        "peak_util_pct": 83.2,
+        "gb": 64.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 381.0,
+        "type": "block_san",
+        "annual_growth_pct": 15.4
+      },
+      "database": {
+        "engine": "postgresql",
+        "version": "13",
+        "size_gb": 310.0
+      },
+      "traffic": {
+        "avg_tps": 21.21,
+        "peak_tps": 80.37,
+        "egress_gb_month": 602.0,
+        "inbound_connections_90d": 172944,
+        "peak_period": "storm season"
+      },
+      "dependencies": {
+        "workloads": [
+          "WL-003",
+          "WL-008",
+          "WL-037",
+          "WL-027"
+        ],
+        "external": [
+          "EXT-payment-gateway (partner)"
+        ]
+      },
+      "licensing": {
+        "model": "open_source"
+      },
+      "compatibility": {
+        "constraints": [],
+        "source_code_available": true,
+        "saas_alternative_available": false
+      },
+      "data": {
+        "classification": "restricted",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.95,
+        "rto_hours": 1,
+        "rpo_minutes": 5
+      },
+      "migration": {
+        "deadline": "2027-03-30",
+        "deadline_driver": "VMware support renewal",
+        "change_appetite": "medium"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 10140.0,
+        "storage_usd": 358.0,
+        "licensing_usd": 0,
+        "operations_labor_usd": 104445.0,
+        "facilities_usd": 1792.0
+      }
+    },
+    {
+      "workload_id": "WL-003",
+      "name": "Claims Adjudication Engine",
+      "owner": {
+        "team": "Claims Core",
+        "accountable_role": "Claims Systems Owner"
+      },
+      "business_criticality": "mission_critical",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "vmware_vm"
+      },
+      "os": {
+        "family": "linux",
+        "version": "RHEL 7",
+        "support_status": "extended_support"
+      },
+      "cpu": {
+        "avg_util_pct": 43.9,
+        "peak_util_pct": 85.8,
+        "vcpus": 20
+      },
+      "memory": {
+        "avg_util_pct": 45.8,
+        "peak_util_pct": 56.9,
+        "gb": 120.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 1660.0,
+        "type": "block_san",
+        "annual_growth_pct": 9.7
+      },
+      "database": {
+        "engine": "oracle",
+        "version": "19c",
+        "size_gb": 3334.0
+      },
+      "traffic": {
+        "avg_tps": 37.76,
+        "peak_tps": 147.94,
+        "egress_gb_month": 191.0,
+        "inbound_connections_90d": 13710,
+        "peak_period": "storm season"
+      },
+      "dependencies": {
+        "workloads": [
+          "WL-005",
+          "WL-027",
+          "WL-006"
+        ],
+        "external": []
+      },
+      "licensing": {
+        "model": "commercial_byol_eligible"
+      },
+      "compatibility": {
+        "constraints": [],
+        "source_code_available": true,
+        "saas_alternative_available": false
+      },
+      "data": {
+        "classification": "restricted",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.9,
+        "rto_hours": 4,
+        "rpo_minutes": 15
+      },
+      "migration": {
+        "deadline": "2028-03-24",
+        "deadline_driver": "VMware support renewal",
+        "change_appetite": "low"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 16200.0,
+        "storage_usd": 1677.0,
+        "licensing_usd": 19584.0,
+        "operations_labor_usd": 98462.0,
+        "facilities_usd": 2886.0
+      }
+    },
+    {
+      "workload_id": "WL-004",
+      "name": "Claims Adjudication Engine 2",
+      "owner": {
+        "team": "Claims Core",
+        "accountable_role": "Claims Systems Owner"
+      },
+      "business_criticality": "mission_critical",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "vmware_vm"
+      },
+      "os": {
+        "family": "linux",
+        "version": "RHEL 7",
+        "support_status": "extended_support"
+      },
+      "cpu": {
+        "avg_util_pct": 36.6,
+        "peak_util_pct": 75.2,
+        "vcpus": 30
+      },
+      "memory": {
+        "avg_util_pct": 59.9,
+        "peak_util_pct": 68.0,
+        "gb": 96.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 978.0,
+        "type": "block_san",
+        "annual_growth_pct": 11.1
+      },
+      "database": {
+        "engine": "oracle",
+        "version": "19c",
+        "size_gb": 2842.0
+      },
+      "traffic": {
+        "avg_tps": 42.69,
+        "peak_tps": 141.15,
+        "egress_gb_month": 148.0,
+        "inbound_connections_90d": 19706,
+        "peak_period": "storm season"
+      },
+      "dependencies": {
+        "workloads": [
+          "WL-005",
+          "WL-027",
+          "WL-006"
+        ],
+        "external": []
+      },
+      "licensing": {
+        "model": "commercial_byol_eligible"
+      },
+      "compatibility": {
+        "constraints": [],
+        "source_code_available": true,
+        "saas_alternative_available": false
+      },
+      "data": {
+        "classification": "restricted",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.9,
+        "rto_hours": 4,
+        "rpo_minutes": 15
+      },
+      "migration": {
+        "deadline": "2028-03-24",
+        "deadline_driver": "VMware support renewal",
+        "change_appetite": "low"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 19260.0,
+        "storage_usd": 1121.0,
+        "licensing_usd": 17963.0,
+        "operations_labor_usd": 141189.0,
+        "facilities_usd": 3887.0
+      }
+    },
+    {
+      "workload_id": "WL-005",
+      "name": "Policy Administration System",
+      "owner": {
+        "team": "Policy Core",
+        "accountable_role": "Policy Systems Owner"
+      },
+      "business_criticality": "mission_critical",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "mainframe"
+      },
+      "os": {
+        "family": "zos",
+        "version": "z/OS 2.5",
+        "support_status": "supported"
+      },
+      "cpu": {
+        "avg_util_pct": 62.0,
+        "peak_util_pct": 87.9
+      },
+      "memory": {
+        "avg_util_pct": 46.3,
+        "peak_util_pct": 72.9
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 6417.0,
+        "type": "block_san",
+        "annual_growth_pct": 9.1
+      },
+      "database": {
+        "engine": "db2",
+        "version": "12",
+        "size_gb": 5545.0
+      },
+      "traffic": {
+        "avg_tps": 135.5,
+        "peak_tps": 331.83,
+        "egress_gb_month": 194.0,
+        "inbound_connections_90d": 59525,
+        "peak_period": "Q4 renewals"
+      },
+      "dependencies": {
+        "workloads": [
+          "WL-006"
+        ],
+        "external": [
+          "EXT-state-regulatory-filing (regulator)"
+        ]
+      },
+      "licensing": {
+        "model": "commercial_cloud_restricted"
+      },
+      "compatibility": {
+        "constraints": [
+          "non_x86_architecture"
+        ],
+        "source_code_available": true,
+        "saas_alternative_available": false
+      },
+      "data": {
+        "classification": "restricted",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.95,
+        "rto_hours": 2,
+        "rpo_minutes": 5
+      },
+      "migration": {
+        "deadline": "2028-03-24",
+        "deadline_driver": "Hardware refresh avoidance",
+        "change_appetite": "low"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 993524.0,
+        "storage_usd": 7256.0,
+        "licensing_usd": 218883.0,
+        "operations_labor_usd": 122884.0,
+        "facilities_usd": 204493.0
+      }
+    },
+    {
+      "workload_id": "WL-006",
+      "name": "Premium Billing and Payments",
+      "owner": {
+        "team": "Finance Systems",
+        "accountable_role": "Billing Product Owner"
+      },
+      "business_criticality": "mission_critical",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "vmware_vm"
+      },
+      "os": {
+        "family": "windows",
+        "version": "Windows Server 2019",
+        "support_status": "supported"
+      },
+      "cpu": {
+        "avg_util_pct": 23.1,
+        "peak_util_pct": 80.8,
+        "vcpus": 14
+      },
+      "memory": {
+        "avg_util_pct": 34.9,
+        "peak_util_pct": 85.6,
+        "gb": 48.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 879.0,
+        "type": "block_san",
+        "annual_growth_pct": 11.8
+      },
+      "database": {
+        "engine": "sqlserver",
+        "version": "2019 Enterprise",
+        "size_gb": 1032.0
+      },
+      "traffic": {
+        "avg_tps": 19.49,
+        "peak_tps": 87.92,
+        "egress_gb_month": 304.0,
+        "inbound_connections_90d": 34099,
+        "peak_period": "month end"
+      },
+      "dependencies": {
+        "workloads": [
+          "WL-005",
+          "WL-037"
+        ],
+        "external": [
+          "EXT-bank-lockbox-sftp (partner)",
+          "EXT-payment-gateway (partner)"
+        ]
+      },
+      "licensing": {
+        "model": "commercial_byol_eligible"
+      },
+      "compatibility": {
+        "constraints": [
+          "fixed_ip_allowlist"
+        ],
+        "source_code_available": true,
+        "saas_alternative_available": false
+      },
+      "data": {
+        "classification": "restricted",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.9,
+        "rto_hours": 4,
+        "rpo_minutes": 15
+      },
+      "migration": {
+        "deadline": "2028-03-24",
+        "deadline_driver": "VMware support renewal",
+        "change_appetite": "medium"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 9180.0,
+        "storage_usd": 1044.0,
+        "licensing_usd": 57483.0,
+        "operations_labor_usd": 115323.0,
+        "facilities_usd": 1938.0
+      }
+    },
+    {
+      "workload_id": "WL-007",
+      "name": "Premium Billing and Payments 2",
+      "owner": {
+        "team": "Finance Systems",
+        "accountable_role": "Billing Product Owner"
+      },
+      "business_criticality": "mission_critical",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "vmware_vm"
+      },
+      "os": {
+        "family": "windows",
+        "version": "Windows Server 2019",
+        "support_status": "supported"
+      },
+      "cpu": {
+        "avg_util_pct": 24.5,
+        "peak_util_pct": 81.1,
+        "vcpus": 12
+      },
+      "memory": {
+        "avg_util_pct": 47.4,
+        "peak_util_pct": 60.2,
+        "gb": 56.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 390.0,
+        "type": "block_san",
+        "annual_growth_pct": 15.4
+      },
+      "database": {
+        "engine": "sqlserver",
+        "version": "2019 Enterprise",
+        "size_gb": 627.0
+      },
+      "traffic": {
+        "avg_tps": 23.83,
+        "peak_tps": 94.36,
+        "egress_gb_month": 366.0,
+        "inbound_connections_90d": 14313,
+        "peak_period": "month end"
+      },
+      "dependencies": {
+        "workloads": [
+          "WL-005",
+          "WL-037"
+        ],
+        "external": [
+          "EXT-bank-lockbox-sftp (partner)",
+          "EXT-payment-gateway (partner)"
+        ]
+      },
+      "licensing": {
+        "model": "commercial_byol_eligible"
+      },
+      "compatibility": {
+        "constraints": [
+          "fixed_ip_allowlist"
+        ],
+        "source_code_available": true,
+        "saas_alternative_available": false
+      },
+      "data": {
+        "classification": "restricted",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.9,
+        "rto_hours": 4,
+        "rpo_minutes": 15
+      },
+      "migration": {
+        "deadline": "2028-03-24",
+        "deadline_driver": "VMware support renewal",
+        "change_appetite": "medium"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 8760.0,
+        "storage_usd": 446.0,
+        "licensing_usd": 28588.0,
+        "operations_labor_usd": 107664.0,
+        "facilities_usd": 1554.0
+      }
+    },
+    {
+      "workload_id": "WL-008",
+      "name": "Claims Document Management",
+      "owner": {
+        "team": "Enterprise Content",
+        "accountable_role": "Content Services Manager"
+      },
+      "business_criticality": "business_critical",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "vmware_vm"
+      },
+      "os": {
+        "family": "windows",
+        "version": "Windows Server 2016",
+        "support_status": "extended_support"
+      },
+      "cpu": {
+        "avg_util_pct": 10.1,
+        "peak_util_pct": 61.8,
+        "vcpus": 10
+      },
+      "memory": {
+        "avg_util_pct": 56.9,
+        "peak_util_pct": 83.1,
+        "gb": 40.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 13911.0,
+        "type": "file_nas",
+        "annual_growth_pct": 22.3
+      },
+      "database": {
+        "engine": "sqlserver",
+        "version": "2016 Standard",
+        "size_gb": 429.0
+      },
+      "traffic": {
+        "avg_tps": 19.06,
+        "peak_tps": 66.72,
+        "egress_gb_month": 1654.0,
+        "inbound_connections_90d": 10056,
+        "peak_period": "storm season"
+      },
+      "dependencies": {
+        "workloads": [
+          "WL-031",
+          "WL-037"
+        ],
+        "external": [
+          "EXT-print-mail-vendor (partner)"
+        ]
+      },
+      "licensing": {
+        "model": "commercial_cloud_restricted"
+      },
+      "compatibility": {
+        "constraints": [
+          "vendor_certification_required"
+        ],
+        "source_code_available": false,
+        "saas_alternative_available": true
+      },
+      "data": {
+        "classification": "confidential",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.5,
+        "rto_hours": 8,
+        "rpo_minutes": 60
+      },
+      "migration": {
+        "deadline": "2027-06-28",
+        "deadline_driver": "Hardware refresh avoidance",
+        "change_appetite": "medium"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 6900.0,
+        "storage_usd": 18086.0,
+        "licensing_usd": 164312.0,
+        "operations_labor_usd": 66565.0,
+        "facilities_usd": 5275.0
+      }
+    },
+    {
+      "workload_id": "WL-009",
+      "name": "Claims Document Management 2",
+      "owner": {
+        "team": "Enterprise Content",
+        "accountable_role": "Content Services Manager"
+      },
+      "business_criticality": "business_critical",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "vmware_vm"
+      },
+      "os": {
+        "family": "windows",
+        "version": "Windows Server 2016",
+        "support_status": "extended_support"
+      },
+      "cpu": {
+        "avg_util_pct": 19.0,
+        "peak_util_pct": 43.5,
+        "vcpus": 12
+      },
+      "memory": {
+        "avg_util_pct": 34.8,
+        "peak_util_pct": 63.9,
+        "gb": 40.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 4953.0,
+        "type": "file_nas",
+        "annual_growth_pct": 34.8
+      },
+      "database": {
+        "engine": "sqlserver",
+        "version": "2016 Standard",
+        "size_gb": 454.0
+      },
+      "traffic": {
+        "avg_tps": 11.6,
+        "peak_tps": 28.21,
+        "egress_gb_month": 1216.0,
+        "inbound_connections_90d": 4249,
+        "peak_period": "storm season"
+      },
+      "dependencies": {
+        "workloads": [
+          "WL-031",
+          "WL-037"
+        ],
+        "external": [
+          "EXT-print-mail-vendor (partner)"
+        ]
+      },
+      "licensing": {
+        "model": "commercial_cloud_restricted"
+      },
+      "compatibility": {
+        "constraints": [
+          "vendor_certification_required"
+        ],
+        "source_code_available": false,
+        "saas_alternative_available": true
+      },
+      "data": {
+        "classification": "confidential",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.5,
+        "rto_hours": 8,
+        "rpo_minutes": 60
+      },
+      "migration": {
+        "deadline": "2027-06-28",
+        "deadline_driver": "Primary data center lease exit",
+        "change_appetite": "medium"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 7800.0,
+        "storage_usd": 5379.0,
+        "licensing_usd": 146628.0,
+        "operations_labor_usd": 80623.0,
+        "facilities_usd": 2891.0
+      }
+    },
+    {
+      "workload_id": "WL-010",
+      "name": "Agent and Broker Portal",
+      "owner": {
+        "team": "Distribution Digital",
+        "accountable_role": "Distribution Platform Lead"
+      },
+      "business_criticality": "business_critical",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "vmware_vm"
+      },
+      "os": {
+        "family": "windows",
+        "version": "Windows Server 2019",
+        "support_status": "supported"
+      },
+      "cpu": {
+        "avg_util_pct": 17.6,
+        "peak_util_pct": 72.4,
+        "vcpus": 4
+      },
+      "memory": {
+        "avg_util_pct": 42.0,
+        "peak_util_pct": 84.0,
+        "gb": 24.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 138.0,
+        "type": "block_san",
+        "annual_growth_pct": 6.5
+      },
+      "database": {
+        "engine": "sqlserver",
+        "version": "2019 Standard",
+        "size_gb": 222.0
+      },
+      "traffic": {
+        "avg_tps": 13.82,
+        "peak_tps": 60.2,
+        "egress_gb_month": 584.0,
+        "inbound_connections_90d": 37883,
+        "peak_period": "Q4 renewals"
+      },
+      "dependencies": {
+        "workloads": [
+          "WL-005",
+          "WL-025",
+          "WL-037"
+        ],
+        "external": []
+      },
+      "licensing": {
+        "model": "custom_inhouse"
+      },
+      "compatibility": {
+        "constraints": [],
+        "source_code_available": true,
+        "saas_alternative_available": false
+      },
+      "data": {
+        "classification": "confidential",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.9,
+        "rto_hours": 4,
+        "rpo_minutes": 30
+      },
+      "migration": {
+        "deadline": "2027-12-25",
+        "deadline_driver": "Primary data center lease exit",
+        "change_appetite": "high"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 3240.0,
+        "storage_usd": 128.0,
+        "licensing_usd": 0,
+        "operations_labor_usd": 68333.0,
+        "facilities_usd": 520.0
+      }
+    },
+    {
+      "workload_id": "WL-011",
+      "name": "Agent and Broker Portal 2",
+      "owner": {
+        "team": "Distribution Digital",
+        "accountable_role": "Distribution Platform Lead"
+      },
+      "business_criticality": "business_critical",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "vmware_vm"
+      },
+      "os": {
+        "family": "windows",
+        "version": "Windows Server 2019",
+        "support_status": "supported"
+      },
+      "cpu": {
+        "avg_util_pct": 16.0,
+        "peak_util_pct": 62.2,
+        "vcpus": 6
+      },
+      "memory": {
+        "avg_util_pct": 53.6,
+        "peak_util_pct": 82.4,
+        "gb": 32.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 204.0,
+        "type": "block_san",
+        "annual_growth_pct": 7.2
+      },
+      "database": {
+        "engine": "sqlserver",
+        "version": "2019 Standard",
+        "size_gb": 121.0
+      },
+      "traffic": {
+        "avg_tps": 10.87,
+        "peak_tps": 47.49,
+        "egress_gb_month": 584.0,
+        "inbound_connections_90d": 76238,
+        "peak_period": "Q4 renewals"
+      },
+      "dependencies": {
+        "workloads": [
+          "WL-005",
+          "WL-025",
+          "WL-037"
+        ],
+        "external": []
+      },
+      "licensing": {
+        "model": "custom_inhouse"
+      },
+      "compatibility": {
+        "constraints": [],
+        "source_code_available": true,
+        "saas_alternative_available": false
+      },
+      "data": {
+        "classification": "confidential",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.9,
+        "rto_hours": 4,
+        "rpo_minutes": 30
+      },
+      "migration": {
+        "deadline": "2027-03-30",
+        "deadline_driver": "Hardware refresh avoidance",
+        "change_appetite": "high"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 4620.0,
+        "storage_usd": 262.0,
+        "licensing_usd": 0,
+        "operations_labor_usd": 61117.0,
+        "facilities_usd": 780.0
+      }
+    },
+    {
+      "workload_id": "WL-012",
+      "name": "Actuarial Modeling Grid",
+      "owner": {
+        "team": "Actuarial Technology",
+        "accountable_role": "Actuarial Platform Owner"
+      },
+      "business_criticality": "business_operational",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "physical_server"
+      },
+      "os": {
+        "family": "linux",
+        "version": "RHEL 8",
+        "support_status": "supported"
+      },
+      "cpu": {
+        "avg_util_pct": 12.9,
+        "peak_util_pct": 97.6,
+        "vcpus": 52
+      },
+      "memory": {
+        "avg_util_pct": 42.4,
+        "peak_util_pct": 69.0,
+        "gb": 504.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 3400.0,
+        "type": "local_disk",
+        "annual_growth_pct": 29.8
+      },
+      "database": {
+        "engine": "none"
+      },
+      "traffic": {
+        "avg_tps": 0.89,
+        "peak_tps": 0.89,
+        "egress_gb_month": 47.0,
+        "inbound_connections_90d": 704,
+        "peak_period": "quarter-end valuation"
+      },
+      "dependencies": {
+        "workloads": [
+          "WL-014"
+        ],
+        "external": []
+      },
+      "licensing": {
+        "model": "commercial_byol_eligible"
+      },
+      "compatibility": {
+        "constraints": [],
+        "source_code_available": true,
+        "saas_alternative_available": false
+      },
+      "data": {
+        "classification": "confidential",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.0,
+        "rto_hours": 24,
+        "rpo_minutes": 240
+      },
+      "migration": {
+        "deadline": "2027-03-30",
+        "deadline_driver": "Primary data center lease exit",
+        "change_appetite": "medium"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 53640.0,
+        "storage_usd": 3655.0,
+        "licensing_usd": 13844.0,
+        "operations_labor_usd": 29793.0,
+        "facilities_usd": 7236.0
+      }
+    },
+    {
+      "workload_id": "WL-013",
+      "name": "Actuarial Modeling Grid 2",
+      "owner": {
+        "team": "Actuarial Technology",
+        "accountable_role": "Actuarial Platform Owner"
+      },
+      "business_criticality": "business_operational",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "physical_server"
+      },
+      "os": {
+        "family": "linux",
+        "version": "RHEL 8",
+        "support_status": "supported"
+      },
+      "cpu": {
+        "avg_util_pct": 5.8,
+        "peak_util_pct": 96.8,
+        "vcpus": 52
+      },
+      "memory": {
+        "avg_util_pct": 58.7,
+        "peak_util_pct": 72.2,
+        "gb": 280.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 4318.0,
+        "type": "local_disk",
+        "annual_growth_pct": 28.2
+      },
+      "database": {
+        "engine": "none"
+      },
+      "traffic": {
+        "avg_tps": 0.01,
+        "peak_tps": 0.01,
+        "egress_gb_month": 29.0,
+        "inbound_connections_90d": 309,
+        "peak_period": "quarter-end valuation"
+      },
+      "dependencies": {
+        "workloads": [
+          "WL-014"
+        ],
+        "external": []
+      },
+      "licensing": {
+        "model": "commercial_byol_eligible"
+      },
+      "compatibility": {
+        "constraints": [],
+        "source_code_available": true,
+        "saas_alternative_available": false
+      },
+      "data": {
+        "classification": "confidential",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.0,
+        "rto_hours": 24,
+        "rpo_minutes": 240
+      },
+      "migration": {
+        "deadline": "2027-03-30",
+        "deadline_driver": "Hardware refresh avoidance",
+        "change_appetite": "medium"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 40200.0,
+        "storage_usd": 4096.0,
+        "licensing_usd": 13674.0,
+        "operations_labor_usd": 38015.0,
+        "facilities_usd": 7505.0
+      }
+    },
+    {
+      "workload_id": "WL-014",
+      "name": "Enterprise Data Warehouse",
+      "owner": {
+        "team": "Data Platform",
+        "accountable_role": "Data Platform Owner"
+      },
+      "business_criticality": "business_critical",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "physical_server"
+      },
+      "os": {
+        "family": "linux",
+        "version": "Oracle Linux 7",
+        "support_status": "extended_support"
+      },
+      "cpu": {
+        "avg_util_pct": 44.8,
+        "peak_util_pct": 94.9,
+        "vcpus": 40
+      },
+      "memory": {
+        "avg_util_pct": 54.2,
+        "peak_util_pct": 67.1,
+        "gb": 320.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 23585.0,
+        "type": "block_san",
+        "annual_growth_pct": 36.2
+      },
+      "database": {
+        "engine": "oracle",
+        "version": "19c",
+        "size_gb": 8892.0
+      },
+      "traffic": {
+        "avg_tps": 1.3,
+        "peak_tps": 3.4,
+        "egress_gb_month": 144.0,
+        "inbound_connections_90d": 4476,
+        "peak_period": "nightly batch"
+      },
+      "dependencies": {
+        "workloads": [
+          "WL-005",
+          "WL-003",
+          "WL-006"
+        ],
+        "external": []
+      },
+      "licensing": {
+        "model": "commercial_byol_eligible"
+      },
+      "compatibility": {
+        "constraints": [],
+        "source_code_available": true,
+        "saas_alternative_available": false
+      },
+      "data": {
+        "classification": "restricted",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.5,
+        "rto_hours": 12,
+        "rpo_minutes": 60
+      },
+      "migration": {
+        "deadline": "2028-03-24",
+        "deadline_driver": "Primary data center lease exit",
+        "change_appetite": "medium"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 37200.0,
+        "storage_usd": 24908.0,
+        "licensing_usd": 45795.0,
+        "operations_labor_usd": 82718.0,
+        "facilities_usd": 11710.0
+      }
+    },
+    {
+      "workload_id": "WL-015",
+      "name": "Enterprise Data Warehouse 2",
+      "owner": {
+        "team": "Data Platform",
+        "accountable_role": "Data Platform Owner"
+      },
+      "business_criticality": "business_critical",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "physical_server"
+      },
+      "os": {
+        "family": "linux",
+        "version": "Oracle Linux 7",
+        "support_status": "extended_support"
+      },
+      "cpu": {
+        "avg_util_pct": 32.3,
+        "peak_util_pct": 84.2,
+        "vcpus": 46
+      },
+      "memory": {
+        "avg_util_pct": 46.3,
+        "peak_util_pct": 67.3,
+        "gb": 432.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 29967.0,
+        "type": "block_san",
+        "annual_growth_pct": 30.1
+      },
+      "database": {
+        "engine": "oracle",
+        "version": "19c",
+        "size_gb": 22913.0
+      },
+      "traffic": {
+        "avg_tps": 3.37,
+        "peak_tps": 9.19,
+        "egress_gb_month": 57.0,
+        "inbound_connections_90d": 3190,
+        "peak_period": "nightly batch"
+      },
+      "dependencies": {
+        "workloads": [
+          "WL-005",
+          "WL-003",
+          "WL-006"
+        ],
+        "external": []
+      },
+      "licensing": {
+        "model": "commercial_byol_eligible"
+      },
+      "compatibility": {
+        "constraints": [],
+        "source_code_available": true,
+        "saas_alternative_available": false
+      },
+      "data": {
+        "classification": "restricted",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.5,
+        "rto_hours": 12,
+        "rpo_minutes": 60
+      },
+      "migration": {
+        "deadline": "2027-10-01",
+        "deadline_driver": "VMware support renewal",
+        "change_appetite": "medium"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 46620.0,
+        "storage_usd": 32625.0,
+        "licensing_usd": 17100.0,
+        "operations_labor_usd": 81782.0,
+        "facilities_usd": 14299.0
+      }
+    },
+    {
+      "workload_id": "WL-016",
+      "name": "Legacy Reporting Server",
+      "owner": {
+        "team": "Data Platform",
+        "accountable_role": "Data Platform Owner"
+      },
+      "business_criticality": "administrative",
+      "lifecycle_status": "sunset_planned",
+      "hosting": {
+        "platform": "vmware_vm"
+      },
+      "os": {
+        "family": "windows",
+        "version": "Windows Server 2012 R2",
+        "support_status": "end_of_life"
+      },
+      "cpu": {
+        "avg_util_pct": 2.1,
+        "peak_util_pct": 3.8,
+        "vcpus": 4
+      },
+      "memory": {
+        "avg_util_pct": 51.4,
+        "peak_util_pct": 61.5,
+        "gb": 8.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 321.0,
+        "type": "block_san",
+        "annual_growth_pct": 0.6
+      },
+      "database": {
+        "engine": "sqlserver",
+        "version": "2012 Standard",
+        "size_gb": 58.0
+      },
+      "traffic": {
+        "avg_tps": 0.01,
+        "peak_tps": 0.01,
+        "egress_gb_month": 1.0,
+        "inbound_connections_90d": 0
+      },
+      "dependencies": {
+        "workloads": [
+          "WL-014"
+        ],
+        "external": []
+      },
+      "licensing": {
+        "model": "commercial_byol_eligible"
+      },
+      "compatibility": {
+        "constraints": [
+          "unsupported_os"
+        ],
+        "source_code_available": false,
+        "saas_alternative_available": false
+      },
+      "data": {
+        "classification": "internal",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.0,
+        "rto_hours": 72,
+        "rpo_minutes": 1440
+      },
+      "migration": {
+        "deadline": "2027-03-30",
+        "deadline_driver": "VMware support renewal",
+        "change_appetite": "low"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 2280.0,
+        "storage_usd": 283.0,
+        "licensing_usd": 41097.0,
+        "operations_labor_usd": 9762.0,
+        "facilities_usd": 574.0
+      }
+    },
+    {
+      "workload_id": "WL-017",
+      "name": "Legacy Reporting Server 2",
+      "owner": {
+        "team": "Data Platform",
+        "accountable_role": "Data Platform Owner"
+      },
+      "business_criticality": "administrative",
+      "lifecycle_status": "sunset_planned",
+      "hosting": {
+        "platform": "vmware_vm"
+      },
+      "os": {
+        "family": "windows",
+        "version": "Windows Server 2012 R2",
+        "support_status": "end_of_life"
+      },
+      "cpu": {
+        "avg_util_pct": 2.6,
+        "peak_util_pct": 3.5,
+        "vcpus": 4
+      },
+      "memory": {
+        "avg_util_pct": 43.2,
+        "peak_util_pct": 67.4,
+        "gb": 16.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 157.0,
+        "type": "block_san",
+        "annual_growth_pct": 0.1
+      },
+      "database": {
+        "engine": "sqlserver",
+        "version": "2012 Standard",
+        "size_gb": 111.0
+      },
+      "traffic": {
+        "avg_tps": 0.05,
+        "peak_tps": 0.08,
+        "egress_gb_month": 0.0,
+        "inbound_connections_90d": 2
+      },
+      "dependencies": {
+        "workloads": [
+          "WL-014"
+        ],
+        "external": []
+      },
+      "licensing": {
+        "model": "commercial_byol_eligible"
+      },
+      "compatibility": {
+        "constraints": [
+          "unsupported_os"
+        ],
+        "source_code_available": false,
+        "saas_alternative_available": false
+      },
+      "data": {
+        "classification": "internal",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.0,
+        "rto_hours": 72,
+        "rpo_minutes": 1440
+      },
+      "migration": {
+        "deadline": "2027-06-28",
+        "deadline_driver": "Primary data center lease exit",
+        "change_appetite": "low"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 2760.0,
+        "storage_usd": 196.0,
+        "licensing_usd": 31953.0,
+        "operations_labor_usd": 12407.0,
+        "facilities_usd": 526.0
+      }
+    },
+    {
+      "workload_id": "WL-018",
+      "name": "Employee Intranet Service",
+      "owner": {
+        "team": "Workplace Technology",
+        "accountable_role": "Workplace Apps Manager"
+      },
+      "business_criticality": "business_operational",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "vmware_vm"
+      },
+      "os": {
+        "family": "linux",
+        "version": "Ubuntu 22.04",
+        "support_status": "supported"
+      },
+      "cpu": {
+        "avg_util_pct": 9.4,
+        "peak_util_pct": 41.1,
+        "vcpus": 2
+      },
+      "memory": {
+        "avg_util_pct": 45.0,
+        "peak_util_pct": 67.0,
+        "gb": 16.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 146.0,
+        "type": "block_san",
+        "annual_growth_pct": 6.5
+      },
+      "database": {
+        "engine": "mysql",
+        "version": "8.0",
+        "size_gb": 36.0
+      },
+      "traffic": {
+        "avg_tps": 3.91,
+        "peak_tps": 8.86,
+        "egress_gb_month": 34.0,
+        "inbound_connections_90d": 8958,
+        "peak_period": "Monday mornings"
+      },
+      "dependencies": {
+        "workloads": [
+          "WL-037"
+        ],
+        "external": []
+      },
+      "licensing": {
+        "model": "open_source"
+      },
+      "compatibility": {
+        "constraints": [],
+        "source_code_available": true,
+        "saas_alternative_available": false
+      },
+      "data": {
+        "classification": "internal",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.5,
+        "rto_hours": 24,
+        "rpo_minutes": 240
+      },
+      "migration": {
+        "deadline": "2027-03-30",
+        "deadline_driver": "Hardware refresh avoidance",
+        "change_appetite": "low"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 1860.0,
+        "storage_usd": 187.0,
+        "licensing_usd": 0,
+        "operations_labor_usd": 37891.0,
+        "facilities_usd": 283.0
+      }
+    },
+    {
+      "workload_id": "WL-019",
+      "name": "Employee Intranet Service 2",
+      "owner": {
+        "team": "Workplace Technology",
+        "accountable_role": "Workplace Apps Manager"
+      },
+      "business_criticality": "business_operational",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "vmware_vm"
+      },
+      "os": {
+        "family": "linux",
+        "version": "Ubuntu 22.04",
+        "support_status": "supported"
+      },
+      "cpu": {
+        "avg_util_pct": 9.8,
+        "peak_util_pct": 33.2,
+        "vcpus": 4
+      },
+      "memory": {
+        "avg_util_pct": 42.2,
+        "peak_util_pct": 62.8,
+        "gb": 8.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 89.0,
+        "type": "block_san",
+        "annual_growth_pct": 5.7
+      },
+      "database": {
+        "engine": "mysql",
+        "version": "8.0",
+        "size_gb": 25.0
+      },
+      "traffic": {
+        "avg_tps": 1.52,
+        "peak_tps": 3.51,
+        "egress_gb_month": 75.0,
+        "inbound_connections_90d": 4630,
+        "peak_period": "Monday mornings"
+      },
+      "dependencies": {
+        "workloads": [
+          "WL-037"
+        ],
+        "external": []
+      },
+      "licensing": {
+        "model": "open_source"
+      },
+      "compatibility": {
+        "constraints": [],
+        "source_code_available": true,
+        "saas_alternative_available": false
+      },
+      "data": {
+        "classification": "internal",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.5,
+        "rto_hours": 24,
+        "rpo_minutes": 240
+      },
+      "migration": {
+        "deadline": "2027-12-25",
+        "deadline_driver": "VMware support renewal",
+        "change_appetite": "low"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 2280.0,
+        "storage_usd": 96.0,
+        "licensing_usd": 0,
+        "operations_labor_usd": 36489.0,
+        "facilities_usd": 506.0
+      }
+    },
+    {
+      "workload_id": "WL-020",
+      "name": "Batch Integration Job Host",
+      "owner": {
+        "team": "Integration Services",
+        "accountable_role": "Integration Lead"
+      },
+      "business_criticality": "business_operational",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "vmware_vm"
+      },
+      "os": {
+        "family": "linux",
+        "version": "RHEL 8",
+        "support_status": "supported"
+      },
+      "cpu": {
+        "avg_util_pct": 12.8,
+        "peak_util_pct": 64.5,
+        "vcpus": 6
+      },
+      "memory": {
+        "avg_util_pct": 34.9,
+        "peak_util_pct": 81.8,
+        "gb": 8.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 92.0,
+        "type": "block_san",
+        "annual_growth_pct": 8.8
+      },
+      "database": {
+        "engine": "none"
+      },
+      "traffic": {
+        "avg_tps": 1.16,
+        "peak_tps": 3.09,
+        "egress_gb_month": 20.0,
+        "inbound_connections_90d": 2761,
+        "peak_period": "nightly batch"
+      },
+      "dependencies": {
+        "workloads": [
+          "WL-005",
+          "WL-014"
+        ],
+        "external": []
+      },
+      "licensing": {
+        "model": "custom_inhouse"
+      },
+      "compatibility": {
+        "constraints": [],
+        "source_code_available": true,
+        "saas_alternative_available": false
+      },
+      "data": {
+        "classification": "confidential",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.5,
+        "rto_hours": 12,
+        "rpo_minutes": 60
+      },
+      "migration": {
+        "deadline": "2027-10-01",
+        "deadline_driver": "VMware support renewal",
+        "change_appetite": "low"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 3180.0,
+        "storage_usd": 96.0,
+        "licensing_usd": 0,
+        "operations_labor_usd": 35432.0,
+        "facilities_usd": 747.0
+      }
+    },
+    {
+      "workload_id": "WL-021",
+      "name": "Batch Integration Job Host 2",
+      "owner": {
+        "team": "Integration Services",
+        "accountable_role": "Integration Lead"
+      },
+      "business_criticality": "business_operational",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "vmware_vm"
+      },
+      "os": {
+        "family": "linux",
+        "version": "RHEL 8",
+        "support_status": "supported"
+      },
+      "cpu": {
+        "avg_util_pct": 16.3,
+        "peak_util_pct": 63.3,
+        "vcpus": 4
+      },
+      "memory": {
+        "avg_util_pct": 54.5,
+        "peak_util_pct": 84.4,
+        "gb": 24.0
+      },
+      "utilization": {
+        "observation_days": 14
+      },
+      "storage": {
+        "size_gb": 221.0,
+        "type": "block_san",
+        "annual_growth_pct": 8.9
+      },
+      "database": {
+        "engine": "none"
+      },
+      "traffic": {
+        "avg_tps": 1.12,
+        "peak_tps": 4.33,
+        "egress_gb_month": 43.0,
+        "inbound_connections_90d": 640,
+        "peak_period": "nightly batch"
+      },
+      "dependencies": {
+        "workloads": [
+          "WL-005",
+          "WL-014"
+        ],
+        "external": []
+      },
+      "licensing": {
+        "model": "custom_inhouse"
+      },
+      "compatibility": {
+        "constraints": [],
+        "source_code_available": true,
+        "saas_alternative_available": false
+      },
+      "data": {
+        "classification": "confidential",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.5,
+        "rto_hours": 12,
+        "rpo_minutes": 60
+      },
+      "migration": {
+        "deadline": "2027-10-01",
+        "deadline_driver": "VMware support renewal",
+        "change_appetite": "low"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 3240.0,
+        "storage_usd": 260.0,
+        "licensing_usd": 0,
+        "operations_labor_usd": 30042.0,
+        "facilities_usd": 545.0
+      }
+    },
+    {
+      "workload_id": "WL-022",
+      "name": "Batch Integration Job Host 3",
+      "owner": {
+        "team": "Integration Services",
+        "accountable_role": "Integration Lead"
+      },
+      "business_criticality": "business_operational",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "vmware_vm"
+      },
+      "os": {
+        "family": "linux",
+        "version": "RHEL 8"
+      },
+      "cpu": {
+        "vcpus": 8
+      },
+      "memory": {
+        "gb": 32.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 205.0,
+        "type": "block_san",
+        "annual_growth_pct": 9.0
+      },
+      "database": {
+        "engine": "none"
+      },
+      "traffic": {
+        "avg_tps": 1.71,
+        "peak_tps": 7.47,
+        "egress_gb_month": 42.0,
+        "inbound_connections_90d": 1066,
+        "peak_period": "nightly batch"
+      },
+      "dependencies": {
+        "workloads": [
+          "WL-005",
+          "WL-014"
+        ],
+        "external": []
+      },
+      "licensing": {
+        "model": "custom_inhouse"
+      },
+      "compatibility": {
+        "constraints": [],
+        "source_code_available": true,
+        "saas_alternative_available": false
+      },
+      "data": {
+        "classification": "confidential",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.5,
+        "rto_hours": 12,
+        "rpo_minutes": 60
+      },
+      "migration": {
+        "deadline": "2027-10-01",
+        "deadline_driver": "Primary data center lease exit",
+        "change_appetite": "low"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 5520.0,
+        "storage_usd": 212.0,
+        "licensing_usd": 0,
+        "operations_labor_usd": 38697.0,
+        "facilities_usd": 1020.0
+      }
+    },
+    {
+      "workload_id": "WL-023",
+      "name": "Batch Integration Job Host 4",
+      "owner": {
+        "team": "Integration Services",
+        "accountable_role": "Integration Lead"
+      },
+      "business_criticality": "business_operational",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "vmware_vm"
+      },
+      "os": {
+        "family": "linux",
+        "version": "RHEL 8",
+        "support_status": "supported"
+      },
+      "cpu": {
+        "avg_util_pct": 9.4,
+        "peak_util_pct": 66.4,
+        "vcpus": 8
+      },
+      "memory": {
+        "avg_util_pct": 49.7,
+        "peak_util_pct": 74.4,
+        "gb": 24.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 89.0,
+        "type": "block_san",
+        "annual_growth_pct": 9.6
+      },
+      "database": {
+        "engine": "none"
+      },
+      "traffic": {
+        "avg_tps": 1.51,
+        "peak_tps": 7.21,
+        "egress_gb_month": 27.0,
+        "inbound_connections_90d": 2306,
+        "peak_period": "nightly batch"
+      },
+      "dependencies": {
+        "workloads": [
+          "WL-005",
+          "WL-014",
+          "WL-099"
+        ],
+        "external": []
+      },
+      "licensing": {
+        "model": "custom_inhouse"
+      },
+      "compatibility": {
+        "constraints": [],
+        "source_code_available": true,
+        "saas_alternative_available": false
+      },
+      "data": {
+        "classification": "confidential",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.5,
+        "rto_hours": 12,
+        "rpo_minutes": 60
+      },
+      "migration": {
+        "deadline": "2027-10-01",
+        "deadline_driver": "Hardware refresh avoidance",
+        "change_appetite": "low"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 5040.0,
+        "storage_usd": 90.0,
+        "licensing_usd": 0,
+        "operations_labor_usd": 34770.0,
+        "facilities_usd": 986.0
+      }
+    },
+    {
+      "workload_id": "WL-024",
+      "name": "Batch Integration Job Host 5",
+      "owner": {
+        "team": "Integration Services",
+        "accountable_role": "Integration Lead"
+      },
+      "business_criticality": "business_operational",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "vmware_vm"
+      },
+      "os": {
+        "family": "linux",
+        "version": "RHEL 8",
+        "support_status": "supported"
+      },
+      "cpu": {
+        "avg_util_pct": 8.2,
+        "peak_util_pct": 75.3,
+        "vcpus": 2
+      },
+      "memory": {
+        "avg_util_pct": 40.5,
+        "peak_util_pct": 56.1,
+        "gb": 24.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 200.0,
+        "type": "block_san",
+        "annual_growth_pct": 5.5
+      },
+      "database": {
+        "engine": "none"
+      },
+      "traffic": {
+        "avg_tps": 1.43,
+        "peak_tps": 3.98,
+        "egress_gb_month": 7.0,
+        "inbound_connections_90d": 509,
+        "peak_period": "nightly batch"
+      },
+      "dependencies": {
+        "workloads": [
+          "WL-005",
+          "WL-014"
+        ],
+        "external": []
+      },
+      "licensing": {
+        "model": "custom_inhouse"
+      },
+      "compatibility": {
+        "constraints": [],
+        "source_code_available": true,
+        "saas_alternative_available": false
+      },
+      "data": {
+        "classification": "confidential",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.5,
+        "rto_hours": 12,
+        "rpo_minutes": 60
+      },
+      "migration": {
+        "deadline": "2027-06-28",
+        "deadline_driver": "Primary data center lease exit",
+        "change_appetite": "low"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 2340.0,
+        "storage_usd": 270.0,
+        "licensing_usd": 0,
+        "operations_labor_usd": 40074.0,
+        "facilities_usd": 299.0
+      }
+    },
+    {
+      "workload_id": "WL-025",
+      "name": "Underwriting Rules Service",
+      "owner": {
+        "team": "Underwriting Technology",
+        "accountable_role": "Underwriting Platform Lead"
+      },
+      "business_criticality": "business_critical",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "vmware_vm"
+      },
+      "os": {
+        "family": "linux",
+        "version": "RHEL 7",
+        "support_status": "extended_support"
+      },
+      "cpu": {
+        "avg_util_pct": 20.6,
+        "peak_util_pct": 82.2,
+        "vcpus": 8
+      },
+      "memory": {
+        "avg_util_pct": 40.1,
+        "peak_util_pct": 87.0,
+        "gb": 32.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 159.0,
+        "type": "block_san",
+        "annual_growth_pct": 6.7
+      },
+      "database": {
+        "engine": "postgresql",
+        "version": "11",
+        "size_gb": 156.0
+      },
+      "traffic": {
+        "avg_tps": 14.08,
+        "peak_tps": 72.09,
+        "egress_gb_month": 26.0,
+        "inbound_connections_90d": 16339,
+        "peak_period": "Q4 renewals"
+      },
+      "dependencies": {
+        "workloads": [
+          "WL-005",
+          "WL-030"
+        ],
+        "external": []
+      },
+      "licensing": {
+        "model": "custom_inhouse"
+      },
+      "compatibility": {
+        "constraints": [],
+        "source_code_available": true,
+        "saas_alternative_available": false
+      },
+      "data": {
+        "classification": "confidential",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.9,
+        "rto_hours": 4,
+        "rpo_minutes": 15
+      },
+      "migration": {
+        "deadline": "2027-10-01",
+        "deadline_driver": "Hardware refresh avoidance",
+        "change_appetite": "high"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 5520.0,
+        "storage_usd": 140.0,
+        "licensing_usd": 0,
+        "operations_labor_usd": 80747.0,
+        "facilities_usd": 1007.0
+      }
+    },
+    {
+      "workload_id": "WL-026",
+      "name": "Underwriting Rules Service 2",
+      "owner": {
+        "team": "Underwriting Technology",
+        "accountable_role": "Underwriting Platform Lead"
+      },
+      "business_criticality": "business_critical",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "vmware_vm"
+      },
+      "os": {
+        "family": "linux",
+        "version": "RHEL 7",
+        "support_status": "extended_support"
+      },
+      "cpu": {
+        "avg_util_pct": 28.5,
+        "peak_util_pct": 80.4,
+        "vcpus": 8
+      },
+      "memory": {
+        "avg_util_pct": 51.8,
+        "peak_util_pct": 76.8,
+        "gb": 48.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 144.0,
+        "type": "block_san",
+        "annual_growth_pct": 6.9
+      },
+      "database": {
+        "engine": "postgresql",
+        "version": "11",
+        "size_gb": 135.0
+      },
+      "traffic": {
+        "avg_tps": 34.19,
+        "peak_tps": 115.05,
+        "egress_gb_month": 37.0,
+        "inbound_connections_90d": 39032,
+        "peak_period": "Q4 renewals"
+      },
+      "dependencies": {
+        "workloads": [
+          "WL-005",
+          "WL-030"
+        ],
+        "external": []
+      },
+      "licensing": {
+        "model": "custom_inhouse"
+      },
+      "compatibility": {
+        "constraints": [],
+        "source_code_available": true,
+        "saas_alternative_available": false
+      },
+      "data": {
+        "classification": "confidential",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.9,
+        "rto_hours": 4,
+        "rpo_minutes": 15
+      },
+      "migration": {
+        "deadline": "2028-03-24",
+        "deadline_driver": "Hardware refresh avoidance",
+        "change_appetite": "high"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 6480.0,
+        "storage_usd": 188.0,
+        "licensing_usd": 0,
+        "operations_labor_usd": 82747.0,
+        "facilities_usd": 1002.0
+      }
+    },
+    {
+      "workload_id": "WL-027",
+      "name": "Fraud Scoring Service",
+      "owner": {
+        "team": "Special Investigations Tech",
+        "accountable_role": "SIU Analytics Lead"
+      },
+      "business_criticality": "business_critical",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "vmware_vm"
+      },
+      "os": {
+        "family": "linux",
+        "version": "Ubuntu 20.04",
+        "support_status": "extended_support"
+      },
+      "cpu": {
+        "avg_util_pct": 28.6,
+        "peak_util_pct": 65.8,
+        "vcpus": 8
+      },
+      "memory": {
+        "avg_util_pct": 33.2,
+        "peak_util_pct": 66.9,
+        "gb": 64.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 1200.0,
+        "type": "block_san",
+        "annual_growth_pct": 27.7
+      },
+      "database": {
+        "engine": "postgresql",
+        "version": "12",
+        "size_gb": 802.0
+      },
+      "traffic": {
+        "avg_tps": 6.46,
+        "peak_tps": 23.54,
+        "egress_gb_month": 26.0,
+        "inbound_connections_90d": 14729,
+        "peak_period": "storm season"
+      },
+      "dependencies": {
+        "workloads": [
+          "WL-014"
+        ],
+        "external": []
+      },
+      "licensing": {
+        "model": "open_source"
+      },
+      "compatibility": {
+        "constraints": [],
+        "source_code_available": true,
+        "saas_alternative_available": false
+      },
+      "data": {
+        "classification": "restricted",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.5,
+        "rto_hours": 8,
+        "rpo_minutes": 60
+      },
+      "migration": {
+        "deadline": "2027-10-01",
+        "deadline_driver": "VMware support renewal",
+        "change_appetite": "high"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 7440.0,
+        "storage_usd": 1147.0,
+        "licensing_usd": 0,
+        "operations_labor_usd": 58451.0,
+        "facilities_usd": 1312.0
+      }
+    },
+    {
+      "workload_id": "WL-028",
+      "name": "Fraud Scoring Service 2",
+      "owner": {
+        "team": "Special Investigations Tech",
+        "accountable_role": "SIU Analytics Lead"
+      },
+      "business_criticality": "business_critical",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "vmware_vm"
+      },
+      "os": {
+        "family": "linux",
+        "version": "Ubuntu 20.04",
+        "support_status": "extended_support"
+      },
+      "cpu": {
+        "avg_util_pct": 20.7,
+        "peak_util_pct": 82.8,
+        "vcpus": 8
+      },
+      "memory": {
+        "avg_util_pct": 40.2,
+        "peak_util_pct": 68.3,
+        "gb": 64.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 997.0,
+        "type": "block_san",
+        "annual_growth_pct": 31.0
+      },
+      "database": {
+        "engine": "postgresql",
+        "version": "12",
+        "size_gb": 756.0
+      },
+      "traffic": {
+        "avg_tps": 16.29,
+        "peak_tps": 69.8,
+        "egress_gb_month": 10.0,
+        "inbound_connections_90d": 16479,
+        "peak_period": "storm season"
+      },
+      "dependencies": {
+        "workloads": [
+          "WL-014"
+        ],
+        "external": []
+      },
+      "licensing": {
+        "model": "open_source"
+      },
+      "compatibility": {
+        "constraints": [],
+        "source_code_available": true,
+        "saas_alternative_available": false
+      },
+      "data": {
+        "classification": "restricted",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.5,
+        "rto_hours": 8,
+        "rpo_minutes": 60
+      },
+      "migration": {
+        "deadline": "2027-10-01",
+        "deadline_driver": "Primary data center lease exit",
+        "change_appetite": "high"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 7440.0,
+        "storage_usd": 1346.0,
+        "licensing_usd": 0,
+        "operations_labor_usd": 59107.0,
+        "facilities_usd": 1252.0
+      }
+    },
+    {
+      "workload_id": "WL-029",
+      "name": "Reinsurance Treaty Calculator",
+      "owner": {
+        "team": "Reinsurance Systems",
+        "accountable_role": "Reinsurance Systems Owner"
+      },
+      "business_criticality": "business_critical",
+      "lifecycle_status": "maintenance_only",
+      "hosting": {
+        "platform": "midrange_unix"
+      },
+      "os": {
+        "family": "solaris",
+        "version": "Solaris 10",
+        "support_status": "end_of_life"
+      },
+      "cpu": {
+        "avg_util_pct": 13.3,
+        "peak_util_pct": 77.6,
+        "vcpus": 14
+      },
+      "memory": {
+        "avg_util_pct": 35.3,
+        "peak_util_pct": 74.1,
+        "gb": 32.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 423.0,
+        "type": "block_san",
+        "annual_growth_pct": 4.9
+      },
+      "database": {
+        "engine": "oracle",
+        "version": "11g",
+        "size_gb": 194.0
+      },
+      "traffic": {
+        "avg_tps": 1.58,
+        "peak_tps": 4.66,
+        "egress_gb_month": 10.0,
+        "inbound_connections_90d": 310,
+        "peak_period": "quarter end"
+      },
+      "dependencies": {
+        "workloads": [
+          "WL-014"
+        ],
+        "external": [
+          "EXT-reinsurer-portal (partner)"
+        ]
+      },
+      "licensing": {
+        "model": "commercial_cloud_restricted"
+      },
+      "compatibility": {
+        "constraints": [
+          "non_x86_architecture",
+          "unsupported_os"
+        ],
+        "source_code_available": false,
+        "saas_alternative_available": true
+      },
+      "data": {
+        "classification": "confidential",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.0,
+        "rto_hours": 24,
+        "rpo_minutes": 240
+      },
+      "migration": {
+        "deadline": "2027-10-01",
+        "deadline_driver": "Hardware refresh avoidance",
+        "change_appetite": "low"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 8220.0,
+        "storage_usd": 469.0,
+        "licensing_usd": 198745.0,
+        "operations_labor_usd": 75528.0,
+        "facilities_usd": 1804.0
+      }
+    },
+    {
+      "workload_id": "WL-030",
+      "name": "Commercial Lines Rating Engine",
+      "owner": {
+        "team": "Commercial Lines Tech",
+        "accountable_role": "Rating Systems Owner"
+      },
+      "business_criticality": "business_critical",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "physical_server"
+      },
+      "os": {
+        "family": "windows",
+        "version": "Windows Server 2016",
+        "support_status": "extended_support"
+      },
+      "cpu": {
+        "avg_util_pct": 29.3,
+        "peak_util_pct": 71.3,
+        "vcpus": 8
+      },
+      "memory": {
+        "avg_util_pct": 35.0,
+        "peak_util_pct": 64.1,
+        "gb": 32.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 129.0,
+        "type": "local_disk",
+        "annual_growth_pct": 4.0
+      },
+      "database": {
+        "engine": "sqlserver",
+        "version": "2016 Standard",
+        "size_gb": 149.0
+      },
+      "traffic": {
+        "avg_tps": 4.14,
+        "peak_tps": 9.99,
+        "egress_gb_month": 28.0,
+        "inbound_connections_90d": 8268,
+        "peak_period": "Q4 renewals"
+      },
+      "dependencies": {
+        "workloads": [],
+        "external": []
+      },
+      "licensing": {
+        "model": "commercial_cloud_restricted"
+      },
+      "compatibility": {
+        "constraints": [
+          "hardware_dongle"
+        ],
+        "source_code_available": false,
+        "saas_alternative_available": false
+      },
+      "data": {
+        "classification": "confidential",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.5,
+        "rto_hours": 8,
+        "rpo_minutes": 60
+      },
+      "migration": {
+        "deadline": "2027-12-25",
+        "deadline_driver": "Primary data center lease exit",
+        "change_appetite": "low"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 5520.0,
+        "storage_usd": 119.0,
+        "licensing_usd": 179305.0,
+        "operations_labor_usd": 74233.0,
+        "facilities_usd": 998.0
+      }
+    },
+    {
+      "workload_id": "WL-031",
+      "name": "Departmental File Shares",
+      "owner": {
+        "team": "Infrastructure Operations",
+        "accountable_role": "Storage Services Manager"
+      },
+      "business_criticality": "business_operational",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "vmware_vm"
+      },
+      "os": {
+        "family": "windows",
+        "version": "Windows Server 2019",
+        "support_status": "supported"
+      },
+      "cpu": {
+        "avg_util_pct": 6.1,
+        "peak_util_pct": 23.2,
+        "vcpus": 8
+      },
+      "memory": {
+        "avg_util_pct": 48.5,
+        "peak_util_pct": 83.0,
+        "gb": 24.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 12610.0,
+        "type": "file_nas",
+        "annual_growth_pct": 20.3
+      },
+      "database": {
+        "engine": "none"
+      },
+      "traffic": {
+        "avg_tps": 9.7,
+        "peak_tps": 22.21,
+        "egress_gb_month": 117.0,
+        "inbound_connections_90d": 11292,
+        "peak_period": "business hours"
+      },
+      "dependencies": {
+        "workloads": [
+          "WL-037"
+        ],
+        "external": []
+      },
+      "licensing": {
+        "model": "commercial_byol_eligible"
+      },
+      "compatibility": {
+        "constraints": [
+          "low_latency_to_onprem"
+        ],
+        "source_code_available": false,
+        "saas_alternative_available": false
+      },
+      "data": {
+        "classification": "confidential",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.5,
+        "rto_hours": 12,
+        "rpo_minutes": 240
+      },
+      "migration": {
+        "deadline": "2028-03-24",
+        "deadline_driver": "Hardware refresh avoidance",
+        "change_appetite": "low"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 5040.0,
+        "storage_usd": 15123.0,
+        "licensing_usd": 38828.0,
+        "operations_labor_usd": 37977.0,
+        "facilities_usd": 4654.0
+      }
+    },
+    {
+      "workload_id": "WL-032",
+      "name": "Departmental File Shares 2",
+      "owner": {
+        "team": "Infrastructure Operations",
+        "accountable_role": "Storage Services Manager"
+      },
+      "business_criticality": "business_operational",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "vmware_vm"
+      },
+      "os": {
+        "family": "windows",
+        "version": "Windows Server 2019",
+        "support_status": "supported"
+      },
+      "cpu": {
+        "avg_util_pct": 14.2,
+        "peak_util_pct": 23.4,
+        "vcpus": 8
+      },
+      "memory": {
+        "avg_util_pct": 32.0,
+        "peak_util_pct": 62.0,
+        "gb": 32.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 14221.0,
+        "type": "file_nas",
+        "annual_growth_pct": 26.2
+      },
+      "database": {
+        "engine": "none"
+      },
+      "traffic": {
+        "avg_tps": 9.41,
+        "peak_tps": 27.85,
+        "egress_gb_month": 59.0,
+        "inbound_connections_90d": 18837,
+        "peak_period": "business hours"
+      },
+      "dependencies": {
+        "workloads": [
+          "WL-037"
+        ],
+        "external": []
+      },
+      "licensing": {
+        "model": "commercial_byol_eligible"
+      },
+      "compatibility": {
+        "constraints": [
+          "low_latency_to_onprem"
+        ],
+        "source_code_available": false,
+        "saas_alternative_available": false
+      },
+      "data": {
+        "classification": "confidential",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.5,
+        "rto_hours": 12,
+        "rpo_minutes": 240
+      },
+      "migration": {
+        "deadline": "2027-06-28",
+        "deadline_driver": "VMware support renewal",
+        "change_appetite": "low"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 5520.0,
+        "storage_usd": 12832.0,
+        "licensing_usd": 27001.0,
+        "operations_labor_usd": 38845.0,
+        "facilities_usd": 5126.0
+      }
+    },
+    {
+      "workload_id": "WL-033",
+      "name": "Engineering Tooling Server",
+      "owner": {
+        "team": "Developer Platform",
+        "accountable_role": "Developer Platform Lead"
+      },
+      "business_criticality": "administrative",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "vmware_vm"
+      },
+      "os": {
+        "family": "linux",
+        "version": "Ubuntu 20.04",
+        "support_status": "extended_support"
+      },
+      "cpu": {
+        "avg_util_pct": 16.3,
+        "peak_util_pct": 83.0,
+        "vcpus": 4
+      },
+      "memory": {
+        "avg_util_pct": 31.7,
+        "peak_util_pct": 69.6,
+        "gb": 32.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 344.0,
+        "type": "block_san",
+        "annual_growth_pct": 10.2
+      },
+      "database": {
+        "engine": "postgresql",
+        "version": "12",
+        "size_gb": 24.0
+      },
+      "traffic": {
+        "avg_tps": 3.98,
+        "peak_tps": 15.78,
+        "egress_gb_month": 45.0,
+        "inbound_connections_90d": 2915,
+        "peak_period": "business hours"
+      },
+      "dependencies": {
+        "workloads": [
+          "WL-037"
+        ],
+        "external": []
+      },
+      "licensing": {
+        "model": "commercial_byol_eligible"
+      },
+      "compatibility": {
+        "constraints": [],
+        "source_code_available": false,
+        "saas_alternative_available": true
+      },
+      "data": {
+        "classification": "internal",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.0,
+        "rto_hours": 24,
+        "rpo_minutes": 240
+      },
+      "migration": {
+        "deadline": "2028-03-24",
+        "deadline_driver": "Hardware refresh avoidance",
+        "change_appetite": "medium"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 3720.0,
+        "storage_usd": 378.0,
+        "licensing_usd": 26893.0,
+        "operations_labor_usd": 9821.0,
+        "facilities_usd": 581.0
+      }
+    },
+    {
+      "workload_id": "WL-034",
+      "name": "Engineering Tooling Server 2",
+      "owner": {
+        "team": "Developer Platform",
+        "accountable_role": "Developer Platform Lead"
+      },
+      "business_criticality": "administrative",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "vmware_vm"
+      },
+      "os": {
+        "family": "linux",
+        "version": "Ubuntu 20.04",
+        "support_status": "extended_support"
+      },
+      "cpu": {
+        "avg_util_pct": 14.5,
+        "peak_util_pct": 56.1,
+        "vcpus": 6
+      },
+      "memory": {
+        "avg_util_pct": 44.6,
+        "peak_util_pct": 67.0,
+        "gb": 32.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 755.0,
+        "type": "block_san",
+        "annual_growth_pct": 11.1
+      },
+      "database": {
+        "engine": "postgresql",
+        "version": "12",
+        "size_gb": 56.0
+      },
+      "traffic": {
+        "avg_tps": 2.97,
+        "peak_tps": 11.57,
+        "egress_gb_month": 52.0,
+        "inbound_connections_90d": 4027,
+        "peak_period": "business hours"
+      },
+      "dependencies": {
+        "workloads": [
+          "WL-037"
+        ],
+        "external": []
+      },
+      "licensing": {
+        "model": "commercial_byol_eligible"
+      },
+      "compatibility": {
+        "constraints": [],
+        "source_code_available": false,
+        "saas_alternative_available": true
+      },
+      "data": {
+        "classification": "internal",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.0,
+        "rto_hours": 24,
+        "rpo_minutes": 240
+      },
+      "migration": {
+        "deadline": "2027-03-30",
+        "deadline_driver": "Primary data center lease exit",
+        "change_appetite": "medium"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 0,
+        "storage_usd": 0,
+        "licensing_usd": 0,
+        "operations_labor_usd": 0,
+        "facilities_usd": 0
+      }
+    },
+    {
+      "workload_id": "WL-035",
+      "name": "Customer Correspondence Generator",
+      "owner": {
+        "team": "Customer Operations Tech",
+        "accountable_role": "Customer Ops Platform Lead"
+      },
+      "business_criticality": "business_critical",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "vmware_vm"
+      },
+      "os": {
+        "family": "windows",
+        "version": "Windows Server 2016",
+        "support_status": "extended_support"
+      },
+      "cpu": {
+        "avg_util_pct": 13.5,
+        "peak_util_pct": 59.5,
+        "vcpus": 8
+      },
+      "memory": {
+        "avg_util_pct": 30.1,
+        "peak_util_pct": 82.2,
+        "gb": 32.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 1488.0,
+        "type": "file_nas",
+        "annual_growth_pct": 17.6
+      },
+      "database": {
+        "engine": "sqlserver",
+        "version": "2016 Standard",
+        "size_gb": 178.0
+      },
+      "traffic": {
+        "avg_tps": 1.54,
+        "peak_tps": 8.03,
+        "egress_gb_month": 248.0,
+        "inbound_connections_90d": 1009,
+        "peak_period": "Q4 renewals"
+      },
+      "dependencies": {
+        "workloads": [
+          "WL-005",
+          "WL-008"
+        ],
+        "external": [
+          "EXT-print-mail-vendor (partner)"
+        ]
+      },
+      "licensing": {
+        "model": "commercial_byol_eligible"
+      },
+      "compatibility": {
+        "constraints": [],
+        "source_code_available": false,
+        "saas_alternative_available": true
+      },
+      "data": {
+        "classification": "restricted",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.5,
+        "rto_hours": 8,
+        "rpo_minutes": 60
+      },
+      "migration": {
+        "deadline": "2028-03-24",
+        "deadline_driver": "VMware support renewal",
+        "change_appetite": "medium"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 5520.0,
+        "storage_usd": 1709.0,
+        "licensing_usd": 15865.0,
+        "operations_labor_usd": 83589.0,
+        "facilities_usd": 1396.0
+      }
+    },
+    {
+      "workload_id": "WL-036",
+      "name": "Customer Correspondence Generator 2",
+      "owner": {
+        "team": "Customer Operations Tech",
+        "accountable_role": "Customer Ops Platform Lead"
+      },
+      "business_criticality": "business_critical",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "vmware_vm"
+      },
+      "os": {
+        "family": "windows",
+        "version": "Windows Server 2016",
+        "support_status": "extended_support"
+      },
+      "cpu": {
+        "avg_util_pct": 18.8,
+        "peak_util_pct": 58.9,
+        "vcpus": 6
+      },
+      "memory": {
+        "avg_util_pct": 51.6,
+        "peak_util_pct": 74.7,
+        "gb": 24.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 1519.0,
+        "type": "file_nas",
+        "annual_growth_pct": 13.6
+      },
+      "database": {
+        "engine": "sqlserver",
+        "version": "2016 Standard",
+        "size_gb": 185.0
+      },
+      "traffic": {
+        "avg_tps": 3.07,
+        "peak_tps": 11.39,
+        "egress_gb_month": 254.0,
+        "inbound_connections_90d": 2234,
+        "peak_period": "Q4 renewals"
+      },
+      "dependencies": {
+        "workloads": [
+          "WL-005",
+          "WL-008"
+        ],
+        "external": [
+          "EXT-print-mail-vendor (partner)"
+        ]
+      },
+      "licensing": {
+        "model": "commercial_byol_eligible"
+      },
+      "compatibility": {
+        "constraints": []
+      },
+      "data": {
+        "classification": "restricted",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.5,
+        "rto_hours": 8,
+        "rpo_minutes": 60
+      },
+      "migration": {
+        "deadline": "2027-06-28",
+        "deadline_driver": "Hardware refresh avoidance",
+        "change_appetite": "medium"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 4140.0,
+        "storage_usd": 1928.0,
+        "licensing_usd": 44090.0,
+        "operations_labor_usd": 69337.0,
+        "facilities_usd": 1165.0
+      }
+    },
+    {
+      "workload_id": "WL-037",
+      "name": "Directory and Authentication Service",
+      "owner": {
+        "team": "Identity Engineering",
+        "accountable_role": "Identity Platform Owner"
+      },
+      "business_criticality": "mission_critical",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "vmware_vm"
+      },
+      "os": {
+        "family": "windows",
+        "version": "Windows Server 2019",
+        "support_status": "supported"
+      },
+      "cpu": {
+        "avg_util_pct": 19.4,
+        "peak_util_pct": 44.5,
+        "vcpus": 8
+      },
+      "memory": {
+        "avg_util_pct": 38.7,
+        "peak_util_pct": 75.5,
+        "gb": 32.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 100.0,
+        "type": "block_san",
+        "annual_growth_pct": 4.4
+      },
+      "database": {
+        "engine": "none"
+      },
+      "traffic": {
+        "avg_tps": 53.7,
+        "peak_tps": 122.92,
+        "egress_gb_month": 13.0,
+        "inbound_connections_90d": 218496,
+        "peak_period": "Monday mornings"
+      },
+      "dependencies": {
+        "workloads": [],
+        "external": []
+      },
+      "licensing": {
+        "model": "commercial_byol_eligible"
+      },
+      "compatibility": {
+        "constraints": [
+          "low_latency_to_onprem"
+        ],
+        "source_code_available": false,
+        "saas_alternative_available": false
+      },
+      "data": {
+        "classification": "restricted",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.95,
+        "rto_hours": 1,
+        "rpo_minutes": 5
+      },
+      "migration": {
+        "deadline": "2027-06-28",
+        "deadline_driver": "Hardware refresh avoidance",
+        "change_appetite": "low"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 5520.0,
+        "storage_usd": 135.0,
+        "licensing_usd": 18331.0,
+        "operations_labor_usd": 106098.0,
+        "facilities_usd": 989.0
+      }
+    },
+    {
+      "workload_id": "WL-038",
+      "name": "Directory and Authentication Service 2",
+      "owner": {
+        "team": "Identity Engineering",
+        "accountable_role": "Identity Platform Owner"
+      },
+      "business_criticality": "mission_critical",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "vmware_vm"
+      },
+      "os": {
+        "family": "windows",
+        "version": "Windows Server 2019",
+        "support_status": "supported"
+      },
+      "cpu": {
+        "avg_util_pct": 13.1,
+        "peak_util_pct": 69.0,
+        "vcpus": 8
+      },
+      "memory": {
+        "avg_util_pct": 56.7,
+        "peak_util_pct": 73.7,
+        "gb": 16.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 147.0,
+        "type": "block_san",
+        "annual_growth_pct": 3.0
+      },
+      "database": {
+        "engine": "none"
+      },
+      "traffic": {
+        "avg_tps": 24.66,
+        "peak_tps": 72.64,
+        "egress_gb_month": 26.0,
+        "inbound_connections_90d": 387385,
+        "peak_period": "Monday mornings"
+      },
+      "dependencies": {
+        "workloads": [],
+        "external": []
+      },
+      "licensing": {
+        "model": "commercial_byol_eligible"
+      },
+      "compatibility": {
+        "constraints": [
+          "low_latency_to_onprem"
+        ],
+        "source_code_available": false,
+        "saas_alternative_available": false
+      },
+      "data": {
+        "classification": "restricted",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.95,
+        "rto_hours": 1,
+        "rpo_minutes": 5
+      },
+      "migration": {
+        "deadline": "2027-06-28",
+        "deadline_driver": "VMware support renewal",
+        "change_appetite": "low"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 4560.0,
+        "storage_usd": 183.0,
+        "licensing_usd": 13125.0,
+        "operations_labor_usd": 130786.0,
+        "facilities_usd": 1003.0
+      }
+    },
+    {
+      "workload_id": "WL-039",
+      "name": "Infrastructure Monitoring Stack",
+      "owner": {
+        "team": "Infrastructure Operations",
+        "accountable_role": "Monitoring Services Lead"
+      },
+      "business_criticality": "business_operational",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "vmware_vm"
+      },
+      "os": {
+        "family": "linux",
+        "version": "RHEL 8",
+        "support_status": "supported"
+      },
+      "cpu": {
+        "avg_util_pct": 26.1,
+        "peak_util_pct": 68.5,
+        "vcpus": 8
+      },
+      "memory": {
+        "avg_util_pct": 42.7,
+        "peak_util_pct": 87.2,
+        "gb": 24.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 1804.0,
+        "type": "block_san",
+        "annual_growth_pct": 35.7
+      },
+      "database": {
+        "engine": "postgresql",
+        "version": "13",
+        "size_gb": 725.0
+      },
+      "traffic": {
+        "avg_tps": 149.43,
+        "peak_tps": 213.23,
+        "egress_gb_month": 22.0,
+        "inbound_connections_90d": 6408
+      },
+      "dependencies": {
+        "workloads": [],
+        "external": []
+      },
+      "licensing": {
+        "model": "open_source"
+      },
+      "compatibility": {
+        "constraints": [],
+        "source_code_available": true,
+        "saas_alternative_available": true
+      },
+      "data": {
+        "classification": "internal",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.5,
+        "rto_hours": 8,
+        "rpo_minutes": 60
+      },
+      "migration": {
+        "deadline": "2027-12-25",
+        "deadline_driver": "Primary data center lease exit",
+        "change_appetite": "medium"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 5040.0,
+        "storage_usd": 2348.0,
+        "licensing_usd": 0,
+        "operations_labor_usd": 36042.0,
+        "facilities_usd": 1489.0
+      }
+    },
+    {
+      "workload_id": "WL-040",
+      "name": "Infrastructure Monitoring Stack 2",
+      "owner": {
+        "team": "Infrastructure Operations",
+        "accountable_role": "Monitoring Services Lead"
+      },
+      "business_criticality": "business_operational",
+      "lifecycle_status": "active",
+      "hosting": {
+        "platform": "vmware_vm"
+      },
+      "os": {
+        "family": "linux",
+        "version": "RHEL 8",
+        "support_status": "supported"
+      },
+      "cpu": {
+        "avg_util_pct": 31.7,
+        "peak_util_pct": 72.4,
+        "vcpus": 6
+      },
+      "memory": {
+        "avg_util_pct": 45.6,
+        "peak_util_pct": 80.3,
+        "gb": 24.0
+      },
+      "utilization": {
+        "observation_days": 90
+      },
+      "storage": {
+        "size_gb": 1743.0,
+        "type": "block_san",
+        "annual_growth_pct": 21.0
+      },
+      "database": {
+        "engine": "postgresql",
+        "version": "13",
+        "size_gb": 484.0
+      },
+      "traffic": {
+        "avg_tps": 72.11,
+        "peak_tps": 122.39,
+        "egress_gb_month": 33.0,
+        "inbound_connections_90d": 2430
+      },
+      "dependencies": {
+        "workloads": [],
+        "external": []
+      },
+      "licensing": {
+        "model": "open_source"
+      },
+      "compatibility": {
+        "constraints": [],
+        "source_code_available": true,
+        "saas_alternative_available": true
+      },
+      "data": {
+        "classification": "internal",
+        "residency": "US-only"
+      },
+      "resilience": {
+        "availability_target_pct": 99.5,
+        "rto_hours": 8,
+        "rpo_minutes": 60
+      },
+      "migration": {
+        "deadline": "2028-03-24",
+        "deadline_driver": "VMware support renewal",
+        "change_appetite": "medium"
+      },
+      "cost": {
+        "basis": "synthetic_allocation",
+        "compute_usd": 4140.0,
+        "storage_usd": 1825.0,
+        "licensing_usd": 0,
+        "operations_labor_usd": 28579.0,
+        "facilities_usd": 1231.0
+      }
+    }
+  ]
+}

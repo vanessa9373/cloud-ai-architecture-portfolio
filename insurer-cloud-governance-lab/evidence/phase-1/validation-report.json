@@ -1,0 +1,93 @@
+{
+  "source": "data/synthetic/workloads.json",
+  "total_records": 40,
+  "valid_records": 40,
+  "error_count": 0,
+  "warning_count": 12,
+  "issues": [
+    {
+      "severity": "WARNING",
+      "code": "MISSING_RECOMMENDED",
+      "workload": "WL-005",
+      "field": "cpu.vcpus",
+      "message": "not provided; treated as unknown"
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_RECOMMENDED",
+      "workload": "WL-005",
+      "field": "memory.gb",
+      "message": "not provided; treated as unknown"
+    },
+    {
+      "severity": "WARNING",
+      "code": "SHORT_OBSERVATION_WINDOW",
+      "workload": "WL-021",
+      "field": "utilization.observation_days",
+      "message": "only 14 days of utilization data; seasonal peaks may be missing"
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_RECOMMENDED",
+      "workload": "WL-022",
+      "field": "os.support_status",
+      "message": "not provided; treated as unknown"
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_RECOMMENDED",
+      "workload": "WL-022",
+      "field": "cpu.avg_util_pct",
+      "message": "not provided; treated as unknown"
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_RECOMMENDED",
+      "workload": "WL-022",
+      "field": "cpu.peak_util_pct",
+      "message": "not provided; treated as unknown"
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_RECOMMENDED",
+      "workload": "WL-022",
+      "field": "memory.avg_util_pct",
+      "message": "not provided; treated as unknown"
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_RECOMMENDED",
+      "workload": "WL-022",
+      "field": "memory.peak_util_pct",
+      "message": "not provided; treated as unknown"
+    },
+    {
+      "severity": "WARNING",
+      "code": "UNKNOWN_DEPENDENCY",
+      "workload": "WL-023",
+      "field": "dependencies.workloads",
+      "message": "'WL-099' is not in the inventory; confirm it or move it to dependencies.external"
+    },
+    {
+      "severity": "WARNING",
+      "code": "ZERO_COST_BASELINE",
+      "workload": "WL-034",
+      "field": "cost",
+      "message": "current cost is zero; savings percentages are undefined for this workload (costs may be allocated to another cost center)"
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_RECOMMENDED",
+      "workload": "WL-036",
+      "field": "compatibility.source_code_available",
+      "message": "not provided; treated as unknown"
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_RECOMMENDED",
+      "workload": "WL-036",
+      "field": "compatibility.saas_alternative_available",
+      "message": "not provided; treated as unknown"
+    }
+  ]
+}

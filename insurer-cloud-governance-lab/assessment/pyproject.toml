@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "migassess"
+version = "0.1.0"
+description = "Migration readiness assessment for a fictional insurer (synthetic data only)"
+requires-python = ">=3.11"
+dependencies = []  # Phase 1 uses the standard library only
+
+[project.optional-dependencies]
+dev = ["pytest==8.4.2"]
+
+[project.scripts]
+migassess = "migassess.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

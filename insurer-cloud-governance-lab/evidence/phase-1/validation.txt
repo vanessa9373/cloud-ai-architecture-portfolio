@@ -1,0 +1,28 @@
+Source:   data/synthetic/workloads.json
+Records:  40
+Valid:    40
+Errors:   0
+Warnings: 12
+
+WARNINGS by code:
+  MISSING_RECOMMENDED        9
+  SHORT_OBSERVATION_WINDOW   1
+  UNKNOWN_DEPENDENCY         1
+  ZERO_COST_BASELINE         1
+
+WARNINGS:
+  [MISSING_RECOMMENDED] WL-005 cpu.vcpus: not provided; treated as unknown
+  [MISSING_RECOMMENDED] WL-005 memory.gb: not provided; treated as unknown
+  [SHORT_OBSERVATION_WINDOW] WL-021 utilization.observation_days: only 14 days of utilization data; seasonal peaks may be missing
+  [MISSING_RECOMMENDED] WL-022 os.support_status: not provided; treated as unknown
+  [MISSING_RECOMMENDED] WL-022 cpu.avg_util_pct: not provided; treated as unknown
+  [MISSING_RECOMMENDED] WL-022 cpu.peak_util_pct: not provided; treated as unknown
+  [MISSING_RECOMMENDED] WL-022 memory.avg_util_pct: not provided; treated as unknown
+  [MISSING_RECOMMENDED] WL-022 memory.peak_util_pct: not provided; treated as unknown
+  [UNKNOWN_DEPENDENCY] WL-023 dependencies.workloads: 'WL-099' is not in the inventory; confirm it or move it to dependencies.external
+  [ZERO_COST_BASELINE] WL-034 cost: current cost is zero; savings percentages are undefined for this workload (costs may be allocated to another cost center)
+  [MISSING_RECOMMENDED] WL-036 compatibility.source_code_available: not provided; treated as unknown
+  [MISSING_RECOMMENDED] WL-036 compatibility.saas_alternative_available: not provided; treated as unknown
+
+Result: PASS (warnings reduce confidence later)
+Report written to evidence/phase-1/validation-report.json
