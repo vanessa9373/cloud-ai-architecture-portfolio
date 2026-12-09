@@ -2,12 +2,15 @@
 
 # Vanessa Awo — Cloud & AI Architecture Portfolio
 
-**Solutions Architect · Solutions Engineer · AI/ML Solutions Architect · Cloud Engineer · SRE · DevOps Engineer**
+**Solutions Architect · Cloud Consultant · AWS AI Strategist · Forward Deployed Engineering**
 
-[![AWS SAA-C03](https://img.shields.io/badge/AWS_SAA--C03-Certified-FF9900?style=flat&logo=amazonaws&logoColor=white)](#certifications-and-technical-skills)
-[![ITIL 4](https://img.shields.io/badge/ITIL_4_Foundation-Certified-6B21A8?style=flat&logoColor=white)](#certifications-and-technical-skills)
-[![Terraform](https://img.shields.io/badge/Terraform-IaC-7B42BC?style=flat&logo=terraform&logoColor=white)](https://terraform.io)
-[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI/CD-2088FF?style=flat&logo=githubactions&logoColor=white)](https://github.com/features/actions)
+*Turning complex business challenges into secure, scalable and intelligent technology solutions.*
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-dvasolutionarchitect-7C3AED?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dvasolutionarchitect)
+[![AWS SAA](https://img.shields.io/badge/AWS-Solutions_Architect_Associate-6D28D9?style=flat&logo=amazonwebservices&logoColor=white)](#certifications-and-technical-skills)
+[![AWS CCP](https://img.shields.io/badge/AWS-Cloud_Practitioner-8B5CF6?style=flat&logo=amazonwebservices&logoColor=white)](#certifications-and-technical-skills)
+[![Terraform](https://img.shields.io/badge/Terraform-IaC-A855F7?style=flat&logo=terraform&logoColor=white)](https://terraform.io)
+[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI/CD-9333EA?style=flat&logo=githubactions&logoColor=white)](https://github.com/features/actions)
 
 </div>
 
@@ -351,11 +354,16 @@ breakdown of each.
 
 ## Certifications and Technical Skills
 
-- **AWS Solutions Architect – Associate (SAA-C03)** — Amazon Web Services, Oct 2025
-- **ITIL® 4 Foundation: IT Service Management** — PeopleCert, Jun 2026
-- **Linux Essentials Certificate** — Linux Professional Institute, May 2025
-- **AWS Solutions Architect – Professional** — In Progress
-- **Architect AI Solutions - Coursera
-- **Architecting Solutions on AWS - Coursera
-  
+- **AWS Certified Solutions Architect – Associate** — Amazon Web Services
+- **AWS Certified Cloud Practitioner** — Amazon Web Services
+- **B.S. Computer Science** — Western Governors University (Jul 2026)
 
+---
+
+## Contact
+
+Open to Solutions Architect, AI Solutions Architect, Cloud Consultant and Forward Deployed Engineer roles.
+
+- LinkedIn: [linkedin.com/in/dvasolutionarchitect](https://www.linkedin.com/in/dvasolutionarchitect)
+- Email: [cloudsolutions2026@gmail.com](mailto:cloudsolutions2026@gmail.com)
+- GitHub profile: [github.com/vanessa9373](https://github.com/vanessa9373)
