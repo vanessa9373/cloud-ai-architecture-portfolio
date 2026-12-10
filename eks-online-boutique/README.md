@@ -2,7 +2,9 @@
 
 > **Engineer:** Vanessa Awo · AWS Solutions Architect Associate  
 > **Stack:** EKS · Terraform · ArgoCD · GitHub Actions · Prometheus · Grafana · Karpenter · Trivy  
-> **Status:** Production-deployed ✅ | GitOps ✅ | Observability ✅ | Security Scanning ✅  
+> **Status:** Deployment-ready architecture — not deployed. Terraform and code are complete; any figures below are design targets or estimates, not measured production results.
+>
+> GitOps ✅ | Observability ✅ | Security Scanning ✅
 > **Full repo:** [github.com/vanessa9373/portfolio-devops-project](https://github.com/vanessa9373/portfolio-devops-project)
 
 ---
@@ -156,14 +158,17 @@ Grafana dashboards: cluster overview, per-service golden signals, Karpenter node
 
 ---
 
-## Key Metrics
+## Design Targets
+
+Targets and expected behavior of the design, not measurements from a running production system.
+
 
 | Metric | Value |
 |--------|-------|
-| Services deployed | 11 microservices (Go · Python · Java · C# · Node.js) |
+| Services defined | 11 microservices (Go · Python · Java · C# · Node.js) |
 | CI pipeline duration | < 10 minutes (parallel service builds) |
 | Node provisioning | < 60 seconds (Karpenter) |
-| EC2 cost reduction | ~30% vs static node groups |
+| EC2 cost reduction (estimate) | ~30% vs static node groups |
 | Security gate | CRITICAL CVEs block deploy |
 | Rollback mechanism | `git revert` → ArgoCD auto-sync |
 | Log retention | CloudWatch: 30 days |
