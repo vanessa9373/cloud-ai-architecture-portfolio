@@ -2,13 +2,15 @@
 
 > **Architect:** Vanessa Awo · AWS Solutions Architect Associate  
 > **Stack:** AWS Lambda (Python 3.12 · arm64) · API Gateway HTTP API · DynamoDB · X-Ray · GitHub Actions  
-> **Status:** Production-deployed ✅ | CI/CD Pipeline ✅ | Unit Tested ✅ | OIDC Auth ✅
+> **Status:** Deployment-ready architecture — not deployed. Terraform and code are complete; any figures below are design targets or estimates, not measured production results.
+>
+> CI/CD pipeline ✅ | Unit tested ✅ | OIDC auth ✅
 
 ---
 
 ## Problem Statement
 
-A team needed a lightweight task management backend with zero infrastructure management overhead, capable of scaling from 0 to 50,000 requests/day without provisioning servers, managing clusters, or paying for idle compute.
+**Illustrative scenario:** a team needs a lightweight task management backend with zero infrastructure management overhead, capable of scaling from 0 to 50,000 requests/day without provisioning servers, managing clusters, or paying for idle compute.
 
 **Goal:** Build a fully serverless REST API that costs <$5/month at low traffic, scales automatically at high traffic, and deploys via CI/CD on every merge to `main`.
 
