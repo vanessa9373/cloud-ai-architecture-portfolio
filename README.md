@@ -18,8 +18,8 @@
 
 ## What's In This Repo
 
-Cloud and AI infrastructure projects demonstrating hands-on skills across Solutions
-Architecture, AI/ML Solutions Architecture, Cloud Engineering, DevOps, and SRE disciplines.
+Cloud and AI projects demonstrating hands-on work across my practice areas — Solutions
+Architecture, Cloud Consulting and AI Strategy & Solutions — built on a DevOps / SRE engineering foundation.
 
 Every project is labeled with an honest status — **Working implementation**, **Locally tested
 prototype**, **Deployment-ready architecture**, **Architecture case study**, or **Work in
@@ -39,13 +39,13 @@ deployment that doesn't exist.
 | [Multi-Account Landing Zone](#2-multi-account-aws-landing-zone) | Deployment-ready architecture | AWS Organizations, SCPs, centralized governance |
 | [EKS Microservices Platform](#5-eks-microservices-platform) | Deployment-ready architecture | GitOps, 11-service deployment, Karpenter |
 
-### Cloud Architecture
+### Solutions Architecture & Cloud Consulting
 [HA WordPress](#1-ha-wordpress-on-aws) · [Multi-Account Landing Zone](#2-multi-account-aws-landing-zone) · [NexaShop E-Commerce](#4-nexashop-e-commerce-platform) · [AWS APAC Forage SA](#6-aws-apac-solutions-architecture-simulation) · [IaC Environment Automation](#9-iac-environment-automation) · [Serverless Order Processing](https://github.com/vanessa9373/aws-serverless-order-processing)
 
-### AI and Machine Learning
+### AI Strategy & Solutions
 [StyleFind Visual Search](https://github.com/vanessa9373/stylefind-visual-search) — visual product search API (embeddings, vector search, reranking). Status: locally tested prototype; AWS deployment is a documented design, not deployed. See its [model card](https://github.com/vanessa9373/stylefind-visual-search/blob/main/docs/model-card.md) and [limitations](https://github.com/vanessa9373/stylefind-visual-search/blob/main/docs/limitations.md).
 
-### DevOps and SRE
+### Engineering Foundation (DevOps & SRE)
 [CI/CD Pipeline Automation](#8-cicd-pipeline-automation) · [Kubernetes Microservices Deployment](#10-kubernetes-microservices-deployment) · [EKS Microservices Platform](#5-eks-microservices-platform) · [Event-Driven Order Processing](#7-event-driven-order-processing) · [19 Hands-On Labs](#labs) · [Serverless Order Processing](https://github.com/vanessa9373/aws-serverless-order-processing) — idempotency, retry/DLQ, least-privilege IAM, Checkov-clean Terraform
 
 ### System Design
@@ -112,8 +112,8 @@ Production-grade, zero-SPOF 3-tier architecture across 3 Availability Zones — 
 | **Security** | WAF (OWASP/SQLi rules), IMDSv2, KMS CMK encryption, SSM Session Manager |
 | **Monitoring** | CloudWatch alarms on p99 latency, 5xx rate, RDS connections |
 
-**SA angle:** Well-Architected review across all 6 pillars with explicit trade-off docs
-**Cloud Engineer angle:** Full Terraform module structure with remote state and DynamoDB locking
+**Solutions Architecture angle:** Well-Architected review across all 6 pillars with explicit trade-off docs
+**Engineering foundation angle:** Full Terraform module structure with remote state and DynamoDB locking
 
 ---
 
@@ -131,8 +131,8 @@ Enterprise-grade multi-account governance — the foundational architecture ever
 | **Identity** | SAML 2.0 SSO via IAM Identity Center |
 | **Security** | GuardDuty + Security Hub centralized across all member accounts |
 
-**SA angle:** Governance-first design — built for a team scaling from 1 to 50+ accounts
-**SRE angle:** Centralized logging and security aggregation as operational foundation
+**Solutions Architecture angle:** Governance-first design — built for a team scaling from 1 to 50+ accounts
+**Engineering foundation (SRE) angle:** Centralized logging and security aggregation as operational foundation
 
 ---
 
@@ -151,8 +151,8 @@ Full CRUD REST API on serverless architecture with CI/CD — 90% cost reduction 
 | **CI/CD** | GitHub Actions with OIDC auth — no long-lived AWS keys |
 | **Est. cost** | ~$2.32/month at 1M requests/month |
 
-**SA angle:** Cost model comparison vs EC2+RDS — quantified TCO for the architecture decision
-**DevOps angle:** OIDC-based GitHub Actions pipeline with zero stored credentials
+**Solutions Architecture angle:** Cost model comparison vs EC2+RDS — quantified TCO for the architecture decision
+**Engineering foundation (DevOps) angle:** OIDC-based GitHub Actions pipeline with zero stored credentials
 
 ---
 
@@ -173,8 +173,8 @@ Cloud-native e-commerce platform designed for 10M+ users — polyglot persistenc
 | **CI/CD** | GitHub Actions: Lambda zip → ECS Fargate → S3 sync → CloudFront invalidation |
 | **Est. cost** | ~$297/month vs ~$1,800/month on-prem equivalent |
 
-**SA angle:** Polyglot persistence — right database for each workload with explicit ADRs
-**Cloud Engineer angle:** End-to-end CI/CD pipeline across Lambda, ECS, and S3
+**Solutions Architecture angle:** Polyglot persistence — right database for each workload with explicit ADRs
+**Engineering foundation angle:** End-to-end CI/CD pipeline across Lambda, ECS, and S3
 
 ---
 
@@ -193,8 +193,8 @@ Full DevOps lifecycle for 11 real microservices across Go, Python, Java, C#, and
 | **Security** | Trivy blocks CRITICAL CVEs · RBAC · NetworkPolicies · External Secrets Operator |
 | **Autoscaling** | Karpenter: node provisioning <60s · ~30% cost reduction vs static node groups |
 
-**DevOps angle:** Complete GitOps workflow from code commit to production deployment
-**SRE angle:** Golden signals observability with automated alerting and Karpenter cost optimization
+**Engineering foundation (DevOps) angle:** Complete GitOps workflow from code commit to production deployment
+**Engineering foundation (SRE) angle:** Golden signals observability with automated alerting and Karpenter cost optimization
 
 ---
 
@@ -212,7 +212,7 @@ Simulated full SA/SE engagement — from technical discovery to architecture des
 | **Objection handling** | Reframed $70→$280/month cost as risk elimination: 3 outages × $5K = $15K/quarter risk |
 | **ADRs** | Elastic Beanstalk over EKS (right-sized for client ops capability) |
 
-**SA/SE angle:** Demonstrates the complete pre-sales motion — discovery → design → communication → objection handling
+**Solutions Architecture angle:** Demonstrates the complete pre-sales motion — discovery → design → communication → objection handling
 
 ---
 
@@ -230,8 +230,8 @@ Order intake API → SQS FIFO → Lambda processor → DynamoDB, with zero dupli
 | **Idempotency** | Processor Lambda writes to DynamoDB with `ConditionExpression = attribute_not_exists(order_id)` |
 | **Compute** | Python 3.12 on Graviton2/arm64 for both validator and processor |
 
-**SA angle:** Exactly-once processing semantics built from at-least-once primitives (SQS + conditional writes)
-**DevOps angle:** Fully serverless, effectively free at learning-volume traffic
+**Solutions Architecture angle:** Exactly-once processing semantics built from at-least-once primitives (SQS + conditional writes)
+**Engineering foundation (DevOps) angle:** Fully serverless, effectively free at learning-volume traffic
 
 ---
 
@@ -250,7 +250,7 @@ End-to-end pipeline that builds, tests, containerizes, and deploys a Node.js API
 | **Environments** | Staging auto-deploys on push to `main`; production requires a manual GitHub Environment approval gate |
 | **Auth** | GitHub OIDC deploy role — no long-lived AWS keys stored in the repo |
 
-**DevOps angle:** Full staged rollout with an automatic, tested rollback path — not just a deploy script
+**Engineering foundation (DevOps) angle:** Full staged rollout with an automatic, tested rollback path — not just a deploy script
 
 ---
 
@@ -267,7 +267,7 @@ Reusable Terraform modules (VPC, security groups, IAM, EC2, RDS) composed into t
 | **Access** | SSM Session Manager only — no SSH keys to rotate or leak, port 22 closed by default in every environment |
 | **Secrets** | RDS `manage_master_user_password = true` — AWS-managed via Secrets Manager, never a plaintext Terraform variable |
 
-**Cloud Engineer angle:** Environment parity through composition, not copy-paste — explicit design-decision writeups for each trade-off
+**Engineering foundation angle:** Environment parity through composition, not copy-paste — explicit design-decision writeups for each trade-off
 
 ---
 
@@ -284,7 +284,7 @@ A production-shaped EKS cluster, entirely from Terraform, running a multi-servic
 | **App** | frontend (nginx) → backend (go-httpbin) → redis, each with HPA scaling on CPU > 60% |
 | **Observability** | IRSA-scoped `CloudWatchAgentServerPolicy` — pod-level permissions, not node-wide |
 
-**DevOps angle:** Cluster and workload both defined and scaled without a single hand-written DaemonSet
+**Engineering foundation (DevOps) angle:** Cluster and workload both defined and scaled without a single hand-written DaemonSet
 
 ---
 
