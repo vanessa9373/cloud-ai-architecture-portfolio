@@ -2,15 +2,17 @@
 
 > **Architect:** Vanessa Awo · AWS Solutions Architect Associate  
 > **Stack:** Terraform · AWS EC2 · RDS Multi-AZ · ALB · CloudFront · WAF · S3  
-> **Status:** Production-deployed ✅ | Infrastructure-as-Code ✅ | Zero SPOF ✅
+> **Status:** Deployment-ready architecture — not deployed. Terraform and code are complete; any figures below are design targets or estimates, not measured production results.
+>
+> Infrastructure-as-Code ✅ | Zero-SPOF design ✅
 
 ---
 
 ## Problem Statement
 
-A client running WordPress on a single EC2 instance experienced **3 outages in Q4** (45–90 min each), costing an estimated **$8,000 in lost revenue** per outage. The site handled ~500 concurrent users at peak and had no automated backups, no SSL, and no CDN.
+**Illustrative scenario (not a real client engagement):** a business running WordPress on a single EC2 instance experiences **3 outages in Q4** (45–90 min each), costing an estimated **$8,000 in lost revenue** per outage. The site handled ~500 concurrent users at peak and had no automated backups, no SSL, and no CDN.
 
-**Goal:** Design and deploy an architecture that achieves **99.9% availability SLO** with auto-scaling, automated failover, and global content delivery — while reducing monthly infrastructure cost by 20%.
+**Goal:** Design a deployable architecture that targets **99.9% availability SLO** with auto-scaling, automated failover, and global content delivery — while reducing monthly infrastructure cost by 20%.
 
 ---
 
